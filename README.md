@@ -1,5 +1,6 @@
 # xStocks Day Racer: four-stock grid
 
+[![make.fun bounty](https://make.fun/badge/stocks-race-24h-20261202-0400.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400)
 [![Rank](https://make.fun/badge/stocks-race-24h-20261202-0400/helloESA/xstocks-day-racer-1202/rank.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400)
 [![Reward](https://make.fun/badge/stocks-race-24h-20261202-0400/helloESA/xstocks-day-racer-1202/reward.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400)
 [![Score](https://make.fun/badge/stocks-race-24h-20261202-0400/helloESA/xstocks-day-racer-1202/score.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400)
